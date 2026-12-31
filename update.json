@@ -1,0 +1,29 @@
+{
+  "latest_build": 1010,
+  "version_name": "2.0.5-mod.10",
+  "date": "2027-01-01",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.10/msm-composer-v2.0.5-mod10-hub-signed.apk",
+  "apk_size": 81084284,
+  "sha256": "15a17809f1433014f832bc2849dc084243089420365032df9813255290ed191d",
+  "notes": "Mod Hub: вкладка ченджлога, автообновление APK, .msmpack и бэкап песен",
+  "pack_url": "",
+  "pack_size": 0,
+  "pack_sha256": "",
+  "changelog": [
+    {
+      "build": 1010,
+      "version": "mod.10",
+      "date": "01.01.2027",
+      "title": "Вкладка ченджлога и автообновление",
+      "portrait": "monster_portrait_square_u09.png",
+      "badge": "UI + OTA",
+      "items": [
+        "Перетаскиваемая кнопка Mod с индикатором доступных обновлений",
+        "Вкладка «Ченджлог» с историей всех версий и реальными портретами",
+        "Автообновление APK через PackageInstaller с проверкой SHA-256",
+        "Доустановка пакетов .msmpack (песни + лог) и ZIP-бэкап песен",
+        "Каталог всех 11 добавленных монстров с официальными описаниями"
+      ]
+    }
+  ]
+}
