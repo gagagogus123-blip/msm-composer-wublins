@@ -1,15 +1,28 @@
 {
-  "latest_build": 1020,
-  "version_name": "2.0.5-mod.20",
+  "latest_build": 1021,
+  "version_name": "2.0.5-mod.21",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.20/msm-composer-v2.0.5-mod20-signed.apk",
-  "apk_size": 87864242,
-  "sha256": "ee957784e4eef3ce1e207d94e6f77f848a0184dee0863ecd196a61ccc8f33338",
-  "notes": "Добавлен новый вублин: Сумерок (Creepuscule, U13, ID 315, всего 82 монстра). 100% оригинальная перкуссия из Steam MSM: 10 ударов (бочки, том, открытые щёточные и закрытые хэты) без вытянутых нот, 28 слоёв анимации с жестом под каждый тип удара. Все правки mod.12..19 сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.21/msm-composer-v2.0.5-mod21-signed.apk",
+  "apk_size": 88614898,
+  "sha256": "3cb9299fdc20c586988a282a5ce8a22fd0ccc3917a0d601ddabb0634a19f5412",
+  "notes": "Добавлен новый вублин: Литка (Scargo, U14, ID 316, всего 83 монстра). 100% оригинальные тарелки из Steam MSM: 6 ударов (гонг-крэш, полный, классика, яркий, приглушённый, сплэш) без сустейнов, 47 слоёв анимации. Все правки mod.12..20 сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1021,
+      "version": "mod.21",
+      "date": "01.01.2027",
+      "title": "Scargo v1 — Литка (U14)",
+      "portrait": "monster_portrait_square_u14.png",
+      "badge": "Вублин #13",
+      "items": [
+        "Добавлена Литка (Scargo, U14, ID 316) — всего 83 монстра!",
+        "100% оригинальные тарелки Steam MSM (10-U14_Monster_01.ogg и U14-Memory.ogg)",
+        "6 самостоятельных ударов тарелок без вытянутых нот; 47 слоёв анимации (7 клипов)"
+      ]
+    },
     {
       "build": 1020,
       "version": "mod.20",
@@ -18,21 +31,8 @@
       "portrait": "monster_portrait_square_u13.png",
       "badge": "Вублин #12",
       "items": [
-        "Добавлен Сумерок (Creepuscule, U13, ID 315) — всего 82 монстра!",
-        "100% оригинальная перкуссия Steam MSM (10-U13_Monster_01..03.ogg и U13-Memory.ogg)",
-        "10 самостоятельных ударов (бочки/том, щёточные и закрытые хэты), без вытянутых нот; 28 слоёв анимации"
-      ]
-    },
-    {
-      "build": 1019,
-      "version": "mod.19",
-      "date": "01.01.2027",
-      "title": "Blipsqueak v1 — Импульспрыг (U12)",
-      "portrait": "monster_portrait_square_u12.png",
-      "badge": "Вублин #11",
-      "items": [
-        "Добавлен Импульспрыг (Blipsqueak, U12, ID 314) — 81 монстр",
-        "4 оригинальные фразы «Eyes / Ears / Nose / Toes» (m % 4), 66 коротких нот, без сустейнов"
+        "Добавлен Сумерок (Creepuscule, U13, ID 315) — 82 монстра",
+        "10 оригинальных ударов перкуссии без сустейнов, 28 слоёв анимации"
       ]
     }
   ]
