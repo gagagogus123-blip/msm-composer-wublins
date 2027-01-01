@@ -1,15 +1,28 @@
 {
-  "latest_build": 1019,
-  "version_name": "2.0.5-mod.19",
+  "latest_build": 1020,
+  "version_name": "2.0.5-mod.20",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.19/msm-composer-v2.0.5-mod19-signed.apk",
-  "apk_size": 86814258,
-  "sha256": "86236004ea735395ac46bc628923bd1fd9755a7fca21e05337026a4d12401234",
-  "notes": "Добавлен новый вублин: Импульспрыг (Blipsqueak, U12, ID 314, всего 81 монстр). 100% оригинальный роботизированный вокал из Steam MSM: 4 фразы «Eyes / Ears / Nose / Toes» (66 коротких нот E1..A6, без вытянутых нот) и U12-Memory.ogg, 53 слоя анимации с жестами под каждое слово. Все правки mod.12..18 (включая Ваджу U11 без сустейнов) сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.20/msm-composer-v2.0.5-mod20-signed.apk",
+  "apk_size": 87864242,
+  "sha256": "ee957784e4eef3ce1e207d94e6f77f848a0184dee0863ecd196a61ccc8f33338",
+  "notes": "Добавлен новый вублин: Сумерок (Creepuscule, U13, ID 315, всего 82 монстра). 100% оригинальная перкуссия из Steam MSM: 10 ударов (бочки, том, открытые щёточные и закрытые хэты) без вытянутых нот, 28 слоёв анимации с жестом под каждый тип удара. Все правки mod.12..19 сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1020,
+      "version": "mod.20",
+      "date": "01.01.2027",
+      "title": "Creepuscule v1 — Сумерок (U13)",
+      "portrait": "monster_portrait_square_u13.png",
+      "badge": "Вублин #12",
+      "items": [
+        "Добавлен Сумерок (Creepuscule, U13, ID 315) — всего 82 монстра!",
+        "100% оригинальная перкуссия Steam MSM (10-U13_Monster_01..03.ogg и U13-Memory.ogg)",
+        "10 самостоятельных ударов (бочки/том, щёточные и закрытые хэты), без вытянутых нот; 28 слоёв анимации"
+      ]
+    },
     {
       "build": 1019,
       "version": "mod.19",
@@ -18,21 +31,8 @@
       "portrait": "monster_portrait_square_u12.png",
       "badge": "Вублин #11",
       "items": [
-        "Добавлен Импульспрыг (Blipsqueak, U12, ID 314) — всего 81 монстр!",
-        "4 оригинальные фразы Steam MSM: «Eyes / Ears / Nose / Toes» (m % 4) и U12-Memory.ogg",
-        "66 коротких нот (E1..A6), без вытянутых нот; 53 слоя анимации (7 клипов, жест под каждое слово)"
-      ]
-    },
-    {
-      "build": 1018,
-      "version": "mod.18",
-      "date": "01.01.2027",
-      "title": "Whajje v2 — без вытянутых нот",
-      "portrait": "monster_portrait_square_u11.png",
-      "badge": "Вублин #10",
-      "items": [
-        "У Ваджи (Whajje, U11, ID 313) убраны все вытянутые ноты (сустейны)",
-        "Оставлены 66 коротких оригинальных нот «whajje» (E1..A6) и U11-Memory.ogg"
+        "Добавлен Импульспрыг (Blipsqueak, U12, ID 314) — 81 монстр",
+        "4 оригинальные фразы «Eyes / Ears / Nose / Toes» (m % 4), 66 коротких нот, без сустейнов"
       ]
     }
   ]
