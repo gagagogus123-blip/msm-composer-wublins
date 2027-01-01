@@ -1,15 +1,28 @@
 {
-  "latest_build": 1034,
-  "version_name": "2.0.5-mod.34",
+  "latest_build": 1035,
+  "version_name": "2.0.5-mod.35",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.34/msm-composer-v2.0.5-mod34-signed.apk",
-  "apk_size": 98582366,
-  "sha256": "1f492eb80a1db4a4f336f292e83673e49164e8076ea43e1cd12d7c15787184c0",
-  "notes": "Хотфикс Червеугодника (Fleechwurm, U20) v3: убраны пикселизация, гранулярная петля и шум mod.33. Чистые 1-цикловые периоды настоящих сэмплов Steam 10-U20_Monster_01 [0.38..0.46s] (C6, -88 дБ) и club01_act03-U20_A_01 (F5/A4, 115 kbps) + гладкий пещерный реверб (RT60=1.08 с, LP 3.5 кГц) и двойное мягкое эхо (300/600 мс).",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.35/msm-composer-v2.0.5-mod35-signed.apk",
+  "apk_size": 99077982,
+  "sha256": "d23929f0be7b5c5e93d7c8eedea292ec918ad1b767ae49c9c5d7499f6be758d8",
+  "notes": "Хотфикс Червеугодника (Fleechwurm, U20) v4: возвращён фирменный короткий «стук» атаки из 10-U20_Monster_01.ogg [0.001..0.042s], тело ноты из чистого 115 kbps Steam-сэмпла club01_act03-U20_A_01 [1.79..2.13s] и 10-U20 [0.38..0.46s], светлый реверб (RT60=0.82 с, LP 8.5 кГц) и чистое эхо (240/480 мс).",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1035,
+      "version": "mod.35",
+      "date": "01.01.2027",
+      "title": "Fleechwurm v4 — родной стук-атака, чистый свист и эхо",
+      "portrait": "monster_portrait_square_u20.png",
+      "badge": "HOTFIX",
+      "items": [
+        "Возвращён фирменный короткий «стук» атаки из 10-U20_Monster_01.ogg [0.001..0.042s] в начале каждой ноты",
+        "Тело ноты из чистого 115 kbps Steam-сэмпла club01_act03-U20_A_01 [1.79..2.13s] и 10-U20 [0.38..0.46s] без пикселизации",
+        "Светлый реверб (RT60=0.82 с, LP 8.5 кГц) и чистое эхо Острова Вублинов (240/480 мс)"
+      ]
+    },
     {
       "build": 1034,
       "version": "mod.34",
@@ -21,19 +34,6 @@
         "Убраны гранулярная петля, белый шум и хрип 31 kbps Vorbis из mod.33",
         "Чистая 1-цикловая база из сэмплов Steam 10-U20_Monster_01 (C6, -88 дБ) и club01_act03-U20_A_01 (F5/A4, 115 kbps)",
         "Тёмный гладкий пещерный реверб (RT60=1.08 с, LP 3.5 кГц) и мягкое двойное эхо (300/600 мс)"
-      ]
-    },
-    {
-      "build": 1033,
-      "version": "mod.33",
-      "date": "01.01.2027",
-      "title": "Fleechwurm v2 — родной свист, эхо и реверб",
-      "portrait": "monster_portrait_square_u20.png",
-      "badge": "HOTFIX",
-      "items": [
-        "Червеугодник (U20) полностью пересобран на родном голосе Острова Вублинов (10-U20_Monster_01.ogg) вместо стерильной петли club01",
-        "Возвращено воздушное дыхание, мягкое вибрато, двойное эхо пещеры и объёмный реверб на коротких и тянущихся нотах",
-        "Мульча (U19) и остальные монстры без изменений"
       ]
     }
   ]
