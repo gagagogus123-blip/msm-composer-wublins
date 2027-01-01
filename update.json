@@ -1,32 +1,31 @@
 {
-  "latest_build": 1015,
-  "version_name": "2.0.5-mod.15",
+  "latest_build": 1016,
+  "version_name": "2.0.5-mod.16",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.15/msm-composer-v2.0.5-mod15-signed.apk",
-  "apk_size": 81100668,
-  "sha256": "1f4614f24c8401e192c2c3f95ff0fa8ec9ffcab4f1e10dabc864b446017ba627",
-  "notes": "Полное сохранение песен при обновлениях: исправлен бэкап (добавлены islands.txt, backupislands.txt и downloads/), автоснимок перед установкой APK и при паузе с внешней копией в Downloads/MSMComposerMod/composer_songs_auto_backup.zip, автовосстановление до старта игры и чистый перезапуск при восстановлении.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.16/msm-composer-v2.0.5-mod16-signed.apk",
+  "apk_size": 84000950,
+  "sha256": "eaa2149784c048bbe548b1b446b156204bd3b8e3592a3db5fe777700834c0e0b",
+  "notes": "Добавлен новый вублин: Гигаер (Gheegur, U10, ID 312, всего 79 монстров). 100% оригинальный саксофон из Steam MSM: 66 коротких и 34 вытянутых ноты с фазовой петлёй, 52 слоя анимации. Автобэкап песен (mod.15), пинч-зум (mod.14), кнопки (mod.13) и оптимизация станка (mod.12) сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
     {
-      "build": 1015,
-      "version": "mod.15",
+      "build": 1016,
+      "version": "mod.16",
       "date": "01.01.2027",
-      "title": "Сохранность песен при обновлениях",
-      "portrait": "monster_portrait_square_u09.png",
-      "badge": "BACKUP",
+      "title": "Gheegur v1 — Гигаер (U10)",
+      "portrait": "monster_portrait_square_u10.png",
+      "badge": "Вублин #9",
       "items": [
-        "Бэкап и восстановление теперь включают islands.txt, backupislands.txt, tracks.xml, save.xml, все song*.xml и downloads/",
-        "Автоснимок перед установкой APK и при сворачивании (если песни изменились) во внутренний _mod_backups и Downloads/MSMComposerMod/composer_songs_auto_backup.zip",
-        "Автовосстановление в ModApp до запуска игры, если обновление очистило или повредило BBB_android1",
-        "Кнопка «ВОССТАНОВИТЬ» в Настройках и чистый перезапуск после восстановления полного бэкапа"
+        "Добавлен Гигаер (Gheegur, U10, ID 312) — всего 79 монстров!",
+        "Мультисэмпл из 10-U10_Monster_01..03.ogg и U10-Memory.ogg: 66 коротких нот (E1..A6) и 34 вытянутые петли (D2..B4)",
+        "52 слоя анимации с привязкой (name, id) и защитой дубликата Left Back Pipe (id=16, 17)"
       ]
     },
     {
-      "build": 1014,
-      "version": "mod.14",
+      "build": 1015,
+      "version": "mod.15",
       "date": "01.01.2027",
       "title": "Единый слой HUD и оптимизация станка",
       "portrait": "monster_portrait_square_u09.png",
