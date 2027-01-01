@@ -1,15 +1,28 @@
 {
-  "latest_build": 1026,
-  "version_name": "2.0.5-mod.26",
+  "latest_build": 1027,
+  "version_name": "2.0.5-mod.27",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.26/msm-composer-v2.0.5-mod26-signed.apk",
-  "apk_size": 91328410,
-  "sha256": "d37e9bf56e730859fbd2ad3f3f56c52e5d6fc25243cec948d5f53aa2e91985ac",
-  "notes": "Хотфикс Приятнога-Петиты (Bona-Petite, U17): все 12 ударов перерезаны в короткие одиночные ваншоты (0.07–0.11 с) без соседних ударов, лишнего хвоста и примеси бочки в снейрах Drum_05/Drum_07. Все 85 монстров и правки mod.12..25 сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.27/msm-composer-v2.0.5-mod27-signed.apk",
+  "apk_size": 92059000,
+  "sha256": "341a6be7869dabf54929746b4a4aea060c01089f9326114270f22febef293c31",
+  "notes": "Добавлен новый вублин: Двамрол (Dwumrohl, U01, ID 319, 86 монстров). 100% оригинальная живая барабанная установка Steam MSM: 12 коротких одиночных ударов (4 бочки, 4 снейра, том, закрытый/открытый хэт и крэш), без сустейнов, 52 слоя анимации с 6 скрытыми руками и синхроном 0 мс. Все правки mod.12..26 сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1027,
+      "version": "mod.27",
+      "date": "01.01.2027",
+      "title": "Dwumrohl v1 — Двамрол (U01)",
+      "portrait": "monster_portrait_square_u01.png",
+      "badge": "Вублин #16",
+      "items": [
+        "Добавлен Двамрол (Dwumrohl, U01, ID 319) — всего 86 монстров!",
+        "100% оригинальные ударные Steam MSM (10-U01_Monster_01..02.ogg и U01-Memory.ogg)",
+        "12 коротких одиночных ударов без сустейнов; 52 слоя анимации с синхроном 0 мс"
+      ]
+    },
     {
       "build": 1026,
       "version": "mod.26",
@@ -18,20 +31,7 @@
       "portrait": "monster_portrait_square_u17.png",
       "badge": "HOTFIX",
       "items": [
-        "Все 12 ударов Приятнога-Петиты (U17) перерезаны в чистые одиночные ваншоты (0.07–0.11 с)",
-        "Убраны лишние соседние удары и хвост реверберации из каждого сэмпла",
-        "Очищены снейры Drum_05/Drum_07 от примеси бочки"
-      ]
-    },
-    {
-      "build": 1025,
-      "version": "mod.25",
-      "date": "01.01.2027",
-      "title": "Bona-Petite v1 — Приятнога-Петита (U17)",
-      "portrait": "monster_portrait_square_u17.png",
-      "badge": "Вублин #15",
-      "items": [
-        "Добавлены Приятнога-Петита (Bona-Petite, U17, ID 318) — юбилейные 85 монстров!"
+        "Все 12 ударов Приятнога-Петиты (U17) перерезаны в чистые одиночные ваншоты"
       ]
     }
   ]
