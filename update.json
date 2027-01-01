@@ -1,37 +1,37 @@
 {
-  "latest_build": 1029,
-  "version_name": "2.0.5-mod.29",
+  "latest_build": 1030,
+  "version_name": "2.0.5-mod.30",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.29/msm-composer-v2.0.5-mod29-signed.apk",
-  "apk_size": 92124536,
-  "sha256": "a1e3ffebccbb3ec4b776472d07da146d582e9d987801bea0ebb8fb880cbcbe22",
-  "notes": "Хотфикс Двамрола (Dwumrohl, U01): убраны двойные удары, удлинён естественный реверб зала (бочки ~0.42 с, снейры/том ~0.50–0.56 с, без фильтров на сухом сигнале), а в слоты тарелок (Drum_10..12) поставлены тарелки Ракотакта и Редкого Ракотакта с ревербом (~0.56–1.35 с). Все 86 монстров и правки mod.12..28 сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.30/msm-composer-v2.0.5-mod30-signed.apk",
+  "apk_size": 94815994,
+  "sha256": "4f2dd0bf683243d490eb8d1d98ada4c8faac7ae87da042637e407ea28433db51",
+  "notes": "Добавлен новый вублин: Астропода (Astropod, U18, ID 320, 87 монстров). 100% оригинальный электросинт Steam MSM (C3/F3/C4): 66 плавных коротких нот (E1..A6) и 34 ровные одноцикловые петли (D2..B4), 43 слоя анимации с мгновенными вспышками огоньков и звуковой волны. Все правки mod.12..29 сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
     {
-      "build": 1029,
-      "version": "mod.29",
+      "build": 1030,
+      "version": "mod.30",
       "date": "01.01.2027",
-      "title": "Dwumrohl v3 — реверб и тарелки Ракотакта",
-      "portrait": "monster_portrait_square_u01.png",
-      "badge": "HOTFIX",
+      "title": "Astropod v1 — Астропода (U18)",
+      "portrait": "monster_portrait_square_u18.png",
+      "badge": "Вублин #17",
       "items": [
-        "Добавлен небольшой естественный реверб комнаты к сырым ударам Двамрола (U01)",
-        "В слоты тарелок (Drum_10..12) поставлены тарелки Ракотакта и Редкого Ракотакта с ревербом",
-        "Сухие бочки/снейры/том без фильтров и питч-шифта"
+        "Добавлена Астропода (Astropod, U18, ID 320) — всего 87 монстров!",
+        "100% оригинальный электросинт Steam MSM (10-U18_Monster_01.ogg и U18-Memory.ogg)",
+        "3 регистра (C3/F3/C4): 66 плавных коротких нот и 34 одноцикловые петли; 43 слоя анимации"
       ]
     },
     {
-      "build": 1028,
-      "version": "mod.28",
+      "build": 1029,
+      "version": "mod.29",
       "date": "01.01.2027",
-      "title": "Dwumrohl v2 — родной сырой звук",
+      "title": "Dwumrohl v3 — объёмный реверб и тарелки Ракотакта",
       "portrait": "monster_portrait_square_u01.png",
       "badge": "HOTFIX",
       "items": [
-        "Убраны фильтры и питч-шифт со всех 12 ударов Двамрола (U01)"
+        "Одиночные удары Двамрола с ревербом зала и тарелками Ракотакта"
       ]
     }
   ]
