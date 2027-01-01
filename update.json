@@ -1,31 +1,32 @@
 {
-  "latest_build": 1014,
-  "version_name": "2.0.5-mod.14",
+  "latest_build": 1015,
+  "version_name": "2.0.5-mod.15",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.14/msm-composer-v2.0.5-mod14-signed.apk",
-  "apk_size": 81092476,
-  "sha256": "eb63e734361034de40912e1fea133c49cb24d796f204c47861992dd09a5588a6",
-  "notes": "Исправлено залипание камеры сверху нотного стана при приближении и отдалении (перенос BSS состояния отсечения тактов с 0x5c4f40 на 0x5c4f60).",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.15/msm-composer-v2.0.5-mod15-signed.apk",
+  "apk_size": 81100668,
+  "sha256": "1f4614f24c8401e192c2c3f95ff0fa8ec9ffcab4f1e10dabc864b446017ba627",
+  "notes": "Полное сохранение песен при обновлениях: исправлен бэкап (добавлены islands.txt, backupislands.txt и downloads/), автоснимок перед установкой APK и при паузе с внешней копией в Downloads/MSMComposerMod/composer_songs_auto_backup.zip, автовосстановление до старта игры и чистый перезапуск при восстановлении.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
     {
-      "build": 1014,
-      "version": "mod.14",
+      "build": 1015,
+      "version": "mod.15",
       "date": "01.01.2027",
-      "title": "Фикс камеры при пинч-зуме",
+      "title": "Сохранность песен при обновлениях",
       "portrait": "monster_portrait_square_u09.png",
-      "badge": "HOTFIX",
+      "badge": "BACKUP",
       "items": [
-        "Устранено залипание камеры сверху нотного стана при приближении и отдалении двумя пальцами (arm64-v8a)",
-        "BSS_STATE перенесён с 0x5c4f40 (где перезаписывал pinch.prevMidY) в 0x5c4f60 с расширением PT_LOAD[3] p_memsz",
-        "Рабочие кнопки (mod.13), оптимизация станка (mod.12) и все 8 вублинов сохранены без изменений"
+        "Бэкап и восстановление теперь включают islands.txt, backupislands.txt, tracks.xml, save.xml, все song*.xml и downloads/",
+        "Автоснимок перед установкой APK и при сворачивании (если песни изменились) во внутренний _mod_backups и Downloads/MSMComposerMod/composer_songs_auto_backup.zip",
+        "Автовосстановление в ModApp до запуска игры, если обновление очистило или повредило BBB_android1",
+        "Кнопка «ВОССТАНОВИТЬ» в Настройках и чистый перезапуск после восстановления полного бэкапа"
       ]
     },
     {
-      "build": 1013,
-      "version": "mod.13",
+      "build": 1014,
+      "version": "mod.14",
       "date": "01.01.2027",
       "title": "Единый слой HUD и оптимизация станка",
       "portrait": "monster_portrait_square_u09.png",
