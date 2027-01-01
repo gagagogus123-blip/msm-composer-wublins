@@ -1,15 +1,28 @@
 {
-  "latest_build": 1018,
-  "version_name": "2.0.5-mod.18",
+  "latest_build": 1019,
+  "version_name": "2.0.5-mod.19",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.18/msm-composer-v2.0.5-mod18-signed.apk",
-  "apk_size": 85661592,
-  "sha256": "7a16f8de4a54aea66ca7363f449f89097329073b1538d1dba80b4cd86cbf4e53",
-  "notes": "Обновление Ваджи (Whajje, U11, ID 313): убраны вытянутые ноты (сустейны). Оставлены только 66 коротких оригинальных нот «whajje» (E1..A6) и U11-Memory.ogg; удалены 34 петли 11-U11_L_*.ogg и 4 *_sust анимации. Всего 80 монстров; Гигаер (U10), автобэкап песен (mod.15), пинч-зум (mod.14), кнопки (mod.13) и оптимизация станка (mod.12) сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.19/msm-composer-v2.0.5-mod19-signed.apk",
+  "apk_size": 86814258,
+  "sha256": "86236004ea735395ac46bc628923bd1fd9755a7fca21e05337026a4d12401234",
+  "notes": "Добавлен новый вублин: Импульспрыг (Blipsqueak, U12, ID 314, всего 81 монстр). 100% оригинальный роботизированный вокал из Steam MSM: 4 фразы «Eyes / Ears / Nose / Toes» (66 коротких нот E1..A6, без вытянутых нот) и U12-Memory.ogg, 53 слоя анимации с жестами под каждое слово. Все правки mod.12..18 (включая Ваджу U11 без сустейнов) сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1019,
+      "version": "mod.19",
+      "date": "01.01.2027",
+      "title": "Blipsqueak v1 — Импульспрыг (U12)",
+      "portrait": "monster_portrait_square_u12.png",
+      "badge": "Вублин #11",
+      "items": [
+        "Добавлен Импульспрыг (Blipsqueak, U12, ID 314) — всего 81 монстр!",
+        "4 оригинальные фразы Steam MSM: «Eyes / Ears / Nose / Toes» (m % 4) и U12-Memory.ogg",
+        "66 коротких нот (E1..A6), без вытянутых нот; 53 слоя анимации (7 клипов, жест под каждое слово)"
+      ]
+    },
     {
       "build": 1018,
       "version": "mod.18",
@@ -19,21 +32,7 @@
       "badge": "Вублин #10",
       "items": [
         "У Ваджи (Whajje, U11, ID 313) убраны все вытянутые ноты (сустейны)",
-        "Оставлены 66 коротких оригинальных нот «whajje» (E1..A6) и U11-Memory.ogg",
-        "Удалены 34 петли 11-U11_L_*.ogg и 4 *_sust анимации (7 клипов в monster_u11_composer.bin)"
-      ]
-    },
-    {
-      "build": 1017,
-      "version": "mod.17",
-      "date": "01.01.2027",
-      "title": "Whajje v1 — Ваджа (U11)",
-      "portrait": "monster_portrait_square_u11.png",
-      "badge": "Вублин #10",
-      "items": [
-        "Добавлен Ваджа (Whajje, U11, ID 313) — юбилейные 80 монстров!",
-        "100% оригинальный вокал Steam MSM (10-U11_Monster_01.ogg и U11-Memory.ogg)",
-        "54 слоя анимации"
+        "Оставлены 66 коротких оригинальных нот «whajje» (E1..A6) и U11-Memory.ogg"
       ]
     }
   ]
