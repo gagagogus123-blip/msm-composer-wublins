@@ -1,15 +1,28 @@
 {
-  "latest_build": 1012,
-  "version_name": "2.0.5-mod.12",
+  "latest_build": 1013,
+  "version_name": "2.0.5-mod.13",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.12/msm-composer-v2.0.5-mod12-signed.apk",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.13/msm-composer-v2.0.5-mod13-signed.apk",
   "apk_size": 81092476,
-  "sha256": "99adae1ffe90bf7a2461ddf4207cd288a0f209f22593ab4e3d6b2ace54e268f4",
-  "notes": "Кнопки на одном слое HUD (composer_base.xml, без перекрытий) и оптимизация нотного станка: MAIN 40 988 -> 28, Staff 52 050 -> 21-78 квадов, FPS ~151 -> ~220-229, CPU GLThread 75% -> 7-22% (arm64-v8a и armeabi-v7a).",
+  "sha256": "05b19877912276e651cff06a268edf41ff8ffb988df819a1ae0284c3a5fd17fa",
+  "notes": "Исправлено открытие кнопок «Журнал» и «Настройки» на Android 14/15/16 (android:exported=\"true\" у ModIntentActivity для implicit msmmod:// интентов).",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1013,
+      "version": "mod.13",
+      "date": "01.01.2027",
+      "title": "Фикс кнопок на Android 14/15/16",
+      "portrait": "monster_portrait_square_u09.png",
+      "badge": "HOTFIX",
+      "items": [
+        "Исправлено открытие кнопок «Журнал» и «Настройки» на Android 14/15/16 (targetSdk 35 блокировал implicit intent msmmod:// для exported=false)",
+        "Добавлена защита от пустого root при вызове меню из ModIntentActivity",
+        "Оптимизация нотного станка (mod.12) и все 8 вублинов сохранены без изменений"
+      ]
+    },
     {
       "build": 1012,
       "version": "mod.12",
@@ -20,10 +33,7 @@
       "items": [
         "Кнопки «Журнал» и «Настройки» встроены прямо в composer_base.xml (слой HUD)",
         "Больше не перекрывают название песни, попапы «Выберите песню» и остров",
-        "Убраны все постоянные оверлей-кнопки поверх OpenGL-окна игры",
-        "Устранена причина лагов нотного станка: закадровые такты (32 768) и номера мер удалены со слоёв MAIN и Staff",
-        "MAIN: 40 988 -> 28 объектов, Staff: 52 050 -> 21-78 квадов, FPS ~151 -> ~220-229, CPU GLThread 75% -> 7-22%",
-        "O(видимые) обновление раскладки и покадровая синхронизация при перемотке/паузе (arm64-v8a и armeabi-v7a)"
+        "MAIN: 40 988 -> 28 объектов, Staff: 52 050 -> 21-78 квадов, FPS ~151 -> ~220-227, CPU GLThread 75% -> 7-27%"
       ]
     }
   ]
