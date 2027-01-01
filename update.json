@@ -1,15 +1,28 @@
 {
-  "latest_build": 1025,
-  "version_name": "2.0.5-mod.25",
+  "latest_build": 1026,
+  "version_name": "2.0.5-mod.26",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.25/msm-composer-v2.0.5-mod25-signed.apk",
-  "apk_size": 91344794,
-  "sha256": "70e997a70792ddbae7a9b809b3398d163d137dd85b05d300a4af9d6b4dc700fb",
-  "notes": "Добавлен новый вублин: Приятнога-Петита (Bona-Petite, U17, ID 318, юбилейные 85 монстров). 100% оригинальная костяная перкуссия Steam MSM: 12 ударов (саб-бочки, рёберные снейры/томы, острые клаки и рим-тики), без сустейнов, 57 слоёв анимации с синхроном 0 мс. Все правки mod.12..24 сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.26/msm-composer-v2.0.5-mod26-signed.apk",
+  "apk_size": 91328410,
+  "sha256": "d37e9bf56e730859fbd2ad3f3f56c52e5d6fc25243cec948d5f53aa2e91985ac",
+  "notes": "Хотфикс Приятнога-Петиты (Bona-Petite, U17): все 12 ударов перерезаны в короткие одиночные ваншоты (0.07–0.11 с) без соседних ударов, лишнего хвоста и примеси бочки в снейрах Drum_05/Drum_07. Все 85 монстров и правки mod.12..25 сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1026,
+      "version": "mod.26",
+      "date": "01.01.2027",
+      "title": "Bona-Petite v2 — короткие одиночные удары",
+      "portrait": "monster_portrait_square_u17.png",
+      "badge": "HOTFIX",
+      "items": [
+        "Все 12 ударов Приятнога-Петиты (U17) перерезаны в чистые одиночные ваншоты (0.07–0.11 с)",
+        "Убраны лишние соседние удары и хвост реверберации из каждого сэмпла",
+        "Очищены снейры Drum_05/Drum_07 от примеси бочки"
+      ]
+    },
     {
       "build": 1025,
       "version": "mod.25",
@@ -18,20 +31,7 @@
       "portrait": "monster_portrait_square_u17.png",
       "badge": "Вублин #15",
       "items": [
-        "Добавлены Приятнога-Петита (Bona-Petite, U17, ID 318) — юбилейные 85 монстров!",
-        "100% оригинальная костяная перкуссия Steam MSM (10-U17_Monster_01.ogg и U17-Memory.ogg)",
-        "12 самостоятельных ударов без сустейнов; 57 слоёв анимации с синхроном 0 мс"
-      ]
-    },
-    {
-      "build": 1024,
-      "version": "mod.24",
-      "date": "01.01.2027",
-      "title": "Pixolotl v2 — плавный чиптюн",
-      "portrait": "monster_portrait_square_u16.png",
-      "badge": "HOTFIX",
-      "items": [
-        "Убраны короткие обрывы и щелчки в звуке Пиксолотля (Pixolotl, U16)"
+        "Добавлены Приятнога-Петита (Bona-Petite, U17, ID 318) — юбилейные 85 монстров!"
       ]
     }
   ]
