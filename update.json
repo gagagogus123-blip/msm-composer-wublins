@@ -1,15 +1,28 @@
 {
-  "latest_build": 1024,
-  "version_name": "2.0.5-mod.24",
+  "latest_build": 1025,
+  "version_name": "2.0.5-mod.25",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.24/msm-composer-v2.0.5-mod24-signed.apk",
-  "apk_size": 90511732,
-  "sha256": "1647d8cb84800de62b5c10fa396817244606e978d186536d0e5b01a90cec7992",
-  "notes": "Хотфикс плавности звука Пиксолотля (Pixolotl, U16, ID 317): убраны короткие обрывы и щелчки в коротких нотах и превью (мягкий вход 5 мс и плавный релиз 95 мс, наложение нот вместо обрезки), выровнена одноцикловая петля на всех 34 сустейнах. Все 84 монстра и правки mod.12..23 сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.25/msm-composer-v2.0.5-mod25-signed.apk",
+  "apk_size": 91344794,
+  "sha256": "70e997a70792ddbae7a9b809b3398d163d137dd85b05d300a4af9d6b4dc700fb",
+  "notes": "Добавлен новый вублин: Приятнога-Петита (Bona-Petite, U17, ID 318, юбилейные 85 монстров). 100% оригинальная костяная перкуссия Steam MSM: 12 ударов (саб-бочки, рёберные снейры/томы, острые клаки и рим-тики), без сустейнов, 57 слоёв анимации с синхроном 0 мс. Все правки mod.12..24 сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1025,
+      "version": "mod.25",
+      "date": "01.01.2027",
+      "title": "Bona-Petite v1 — Приятнога-Петита (U17)",
+      "portrait": "monster_portrait_square_u17.png",
+      "badge": "Вублин #15",
+      "items": [
+        "Добавлены Приятнога-Петита (Bona-Petite, U17, ID 318) — юбилейные 85 монстров!",
+        "100% оригинальная костяная перкуссия Steam MSM (10-U17_Monster_01.ogg и U17-Memory.ogg)",
+        "12 самостоятельных ударов без сустейнов; 57 слоёв анимации с синхроном 0 мс"
+      ]
+    },
     {
       "build": 1024,
       "version": "mod.24",
@@ -18,21 +31,7 @@
       "portrait": "monster_portrait_square_u16.png",
       "badge": "HOTFIX",
       "items": [
-        "Убраны короткие обрывы и щелчки в звуке Пиксолотля (Pixolotl, U16)",
-        "Мягкий вход 5 мс и плавное затухание 95 мс на всех 66 коротких нотах",
-        "Ровная одноцикловая петля без пульсаций амплитуды на всех 34 сустейнах"
-      ]
-    },
-    {
-      "build": 1023,
-      "version": "mod.23",
-      "date": "01.01.2027",
-      "title": "Pixolotl v1 — Пиксолотль (U16)",
-      "portrait": "monster_portrait_square_u16.png",
-      "badge": "Вублин #14",
-      "items": [
-        "Добавлен Пиксолотль (Pixolotl, U16, ID 317) — всего 84 монстра!",
-        "37 слоёв анимации с синхроном 0 мс"
+        "Убраны короткие обрывы и щелчки в звуке Пиксолотля (Pixolotl, U16)"
       ]
     }
   ]
