@@ -1,15 +1,28 @@
 {
-  "latest_build": 1017,
-  "version_name": "2.0.5-mod.17",
+  "latest_build": 1018,
+  "version_name": "2.0.5-mod.18",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.17/msm-composer-v2.0.5-mod17-signed.apk",
-  "apk_size": 87835192,
-  "sha256": "fa98384b4ce92cdb914e515069eeee188f2d2425a14cee25725038f42bfe9eac",
-  "notes": "Добавлен новый вублин: Ваджа (Whajje, U11, ID 313, юбилейные 80 монстров). 100% оригинальный вокал из Steam MSM: 66 коротких «whajje» и 34 вытянутые петли (phase-locked), 54 слоя анимации. Гигаер (U10), автобэкап песен (mod.15), пинч-зум (mod.14), кнопки (mod.13) и оптимизация станка (mod.12) сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.18/msm-composer-v2.0.5-mod18-signed.apk",
+  "apk_size": 85661592,
+  "sha256": "7a16f8de4a54aea66ca7363f449f89097329073b1538d1dba80b4cd86cbf4e53",
+  "notes": "Обновление Ваджи (Whajje, U11, ID 313): убраны вытянутые ноты (сустейны). Оставлены только 66 коротких оригинальных нот «whajje» (E1..A6) и U11-Memory.ogg; удалены 34 петли 11-U11_L_*.ogg и 4 *_sust анимации. Всего 80 монстров; Гигаер (U10), автобэкап песен (mod.15), пинч-зум (mod.14), кнопки (mod.13) и оптимизация станка (mod.12) сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1018,
+      "version": "mod.18",
+      "date": "01.01.2027",
+      "title": "Whajje v2 — без вытянутых нот",
+      "portrait": "monster_portrait_square_u11.png",
+      "badge": "Вублин #10",
+      "items": [
+        "У Ваджи (Whajje, U11, ID 313) убраны все вытянутые ноты (сустейны)",
+        "Оставлены 66 коротких оригинальных нот «whajje» (E1..A6) и U11-Memory.ogg",
+        "Удалены 34 петли 11-U11_L_*.ogg и 4 *_sust анимации (7 клипов в monster_u11_composer.bin)"
+      ]
+    },
     {
       "build": 1017,
       "version": "mod.17",
@@ -20,20 +33,7 @@
       "items": [
         "Добавлен Ваджа (Whajje, U11, ID 313) — юбилейные 80 монстров!",
         "100% оригинальный вокал Steam MSM (10-U11_Monster_01.ogg и U11-Memory.ogg)",
-        "66 коротких нот (E1..A6) и 34 вытянутых петли (D2..B4), 54 слоя анимации"
-      ]
-    },
-    {
-      "build": 1016,
-      "version": "mod.16",
-      "date": "01.01.2027",
-      "title": "Единый слой HUD и оптимизация станка",
-      "portrait": "monster_portrait_square_u09.png",
-      "badge": "FPS + HUD",
-      "items": [
-        "Кнопки «Журнал» и «Настройки» встроены прямо в composer_base.xml (слой HUD)",
-        "Больше не перекрывают название песни, попапы «Выберите песню» и остров",
-        "MAIN: 40 988 -> 28 объектов, Staff: 52 050 -> 21-78 квадов, FPS ~151 -> ~220-227, CPU GLThread 75% -> 7-27%"
+        "54 слоя анимации"
       ]
     }
   ]
