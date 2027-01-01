@@ -1,15 +1,28 @@
 {
-  "latest_build": 1027,
-  "version_name": "2.0.5-mod.27",
+  "latest_build": 1028,
+  "version_name": "2.0.5-mod.28",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.27/msm-composer-v2.0.5-mod27-signed.apk",
-  "apk_size": 92059000,
-  "sha256": "341a6be7869dabf54929746b4a4aea060c01089f9326114270f22febef293c31",
-  "notes": "Добавлен новый вублин: Двамрол (Dwumrohl, U01, ID 319, 86 монстров). 100% оригинальная живая барабанная установка Steam MSM: 12 коротких одиночных ударов (4 бочки, 4 снейра, том, закрытый/открытый хэт и крэш), без сустейнов, 52 слоя анимации с 6 скрытыми руками и синхроном 0 мс. Все правки mod.12..26 сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.28/msm-composer-v2.0.5-mod28-signed.apk",
+  "apk_size": 92067192,
+  "sha256": "be8af3e04348d9af90ce86cb7bc9b2b0de593c76d852cec23a8dd67db934a95f",
+  "notes": "Хотфикс Двамрола (Dwumrohl, U01): убраны все фильтры HPF/LPF, питч-шифт и искусственная комната — чистая полнодиапазонная нарезка из оригинальных 10-U01_Monster_01..02.ogg и U01-Memory.ogg с короткими одиночными ударами. Все 86 монстров и правки mod.12..27 сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
+    {
+      "build": 1028,
+      "version": "mod.28",
+      "date": "01.01.2027",
+      "title": "Dwumrohl v2 — родной сырой звук",
+      "portrait": "monster_portrait_square_u01.png",
+      "badge": "HOTFIX",
+      "items": [
+        "Убраны все фильтры HPF/LPF, питч-шифт и искусственная комната со всех 12 ударов Двамрола (U01)",
+        "Чистая полнодиапазонная нарезка из 10-U01_Monster_01..02.ogg и U01-Memory.ogg",
+        "Сохранены короткие одиночные удары и живой родной тембр барабанов"
+      ]
+    },
     {
       "build": 1027,
       "version": "mod.27",
@@ -18,20 +31,7 @@
       "portrait": "monster_portrait_square_u01.png",
       "badge": "Вублин #16",
       "items": [
-        "Добавлен Двамрол (Dwumrohl, U01, ID 319) — всего 86 монстров!",
-        "100% оригинальные ударные Steam MSM (10-U01_Monster_01..02.ogg и U01-Memory.ogg)",
-        "12 коротких одиночных ударов без сустейнов; 52 слоя анимации с синхроном 0 мс"
-      ]
-    },
-    {
-      "build": 1026,
-      "version": "mod.26",
-      "date": "01.01.2027",
-      "title": "Bona-Petite v2 — короткие одиночные удары",
-      "portrait": "monster_portrait_square_u17.png",
-      "badge": "HOTFIX",
-      "items": [
-        "Все 12 ударов Приятнога-Петиты (U17) перерезаны в чистые одиночные ваншоты"
+        "Добавлен Двамрол (Dwumrohl, U01, ID 319) — всего 86 монстров!"
       ]
     }
   ]
