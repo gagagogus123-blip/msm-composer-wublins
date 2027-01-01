@@ -1,31 +1,31 @@
 {
-  "latest_build": 1013,
-  "version_name": "2.0.5-mod.13",
+  "latest_build": 1014,
+  "version_name": "2.0.5-mod.14",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.13/msm-composer-v2.0.5-mod13-signed.apk",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.14/msm-composer-v2.0.5-mod14-signed.apk",
   "apk_size": 81092476,
-  "sha256": "05b19877912276e651cff06a268edf41ff8ffb988df819a1ae0284c3a5fd17fa",
-  "notes": "Исправлено открытие кнопок «Журнал» и «Настройки» на Android 14/15/16 (android:exported=\"true\" у ModIntentActivity для implicit msmmod:// интентов).",
+  "sha256": "eb63e734361034de40912e1fea133c49cb24d796f204c47861992dd09a5588a6",
+  "notes": "Исправлено залипание камеры сверху нотного стана при приближении и отдалении (перенос BSS состояния отсечения тактов с 0x5c4f40 на 0x5c4f60).",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
     {
-      "build": 1013,
-      "version": "mod.13",
+      "build": 1014,
+      "version": "mod.14",
       "date": "01.01.2027",
-      "title": "Фикс кнопок на Android 14/15/16",
+      "title": "Фикс камеры при пинч-зуме",
       "portrait": "monster_portrait_square_u09.png",
       "badge": "HOTFIX",
       "items": [
-        "Исправлено открытие кнопок «Журнал» и «Настройки» на Android 14/15/16 (targetSdk 35 блокировал implicit intent msmmod:// для exported=false)",
-        "Добавлена защита от пустого root при вызове меню из ModIntentActivity",
-        "Оптимизация нотного станка (mod.12) и все 8 вублинов сохранены без изменений"
+        "Устранено залипание камеры сверху нотного стана при приближении и отдалении двумя пальцами (arm64-v8a)",
+        "BSS_STATE перенесён с 0x5c4f40 (где перезаписывал pinch.prevMidY) в 0x5c4f60 с расширением PT_LOAD[3] p_memsz",
+        "Рабочие кнопки (mod.13), оптимизация станка (mod.12) и все 8 вублинов сохранены без изменений"
       ]
     },
     {
-      "build": 1012,
-      "version": "mod.12",
+      "build": 1013,
+      "version": "mod.13",
       "date": "01.01.2027",
       "title": "Единый слой HUD и оптимизация станка",
       "portrait": "monster_portrait_square_u09.png",
