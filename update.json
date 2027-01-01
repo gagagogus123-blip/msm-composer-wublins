@@ -1,31 +1,31 @@
 {
-  "latest_build": 1016,
-  "version_name": "2.0.5-mod.16",
+  "latest_build": 1017,
+  "version_name": "2.0.5-mod.17",
   "date": "2027-01-01",
-  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.16/msm-composer-v2.0.5-mod16-signed.apk",
-  "apk_size": 84000950,
-  "sha256": "eaa2149784c048bbe548b1b446b156204bd3b8e3592a3db5fe777700834c0e0b",
-  "notes": "Добавлен новый вублин: Гигаер (Gheegur, U10, ID 312, всего 79 монстров). 100% оригинальный саксофон из Steam MSM: 66 коротких и 34 вытянутых ноты с фазовой петлёй, 52 слоя анимации. Автобэкап песен (mod.15), пинч-зум (mod.14), кнопки (mod.13) и оптимизация станка (mod.12) сохранены.",
+  "apk_url": "https://github.com/gagagogus123-blip/msm-composer-wublins/releases/download/v2.0.5-mod.17/msm-composer-v2.0.5-mod17-signed.apk",
+  "apk_size": 87835192,
+  "sha256": "fa98384b4ce92cdb914e515069eeee188f2d2425a14cee25725038f42bfe9eac",
+  "notes": "Добавлен новый вублин: Ваджа (Whajje, U11, ID 313, юбилейные 80 монстров). 100% оригинальный вокал из Steam MSM: 66 коротких «whajje» и 34 вытянутые петли (phase-locked), 54 слоя анимации. Гигаер (U10), автобэкап песен (mod.15), пинч-зум (mod.14), кнопки (mod.13) и оптимизация станка (mod.12) сохранены.",
   "pack_url": "",
   "pack_size": 0,
   "pack_sha256": "",
   "changelog": [
     {
-      "build": 1016,
-      "version": "mod.16",
+      "build": 1017,
+      "version": "mod.17",
       "date": "01.01.2027",
-      "title": "Gheegur v1 — Гигаер (U10)",
-      "portrait": "monster_portrait_square_u10.png",
-      "badge": "Вублин #9",
+      "title": "Whajje v1 — Ваджа (U11)",
+      "portrait": "monster_portrait_square_u11.png",
+      "badge": "Вублин #10",
       "items": [
-        "Добавлен Гигаер (Gheegur, U10, ID 312) — всего 79 монстров!",
-        "Мультисэмпл из 10-U10_Monster_01..03.ogg и U10-Memory.ogg: 66 коротких нот (E1..A6) и 34 вытянутые петли (D2..B4)",
-        "52 слоя анимации с привязкой (name, id) и защитой дубликата Left Back Pipe (id=16, 17)"
+        "Добавлен Ваджа (Whajje, U11, ID 313) — юбилейные 80 монстров!",
+        "100% оригинальный вокал Steam MSM (10-U11_Monster_01.ogg и U11-Memory.ogg)",
+        "66 коротких нот (E1..A6) и 34 вытянутых петли (D2..B4), 54 слоя анимации"
       ]
     },
     {
-      "build": 1015,
-      "version": "mod.15",
+      "build": 1016,
+      "version": "mod.16",
       "date": "01.01.2027",
       "title": "Единый слой HUD и оптимизация станка",
       "portrait": "monster_portrait_square_u09.png",
